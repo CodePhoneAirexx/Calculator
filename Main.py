@@ -17,3 +17,5 @@ elif Math == "%":
     print(num1 % num2)
 else:
     print("Invalid operation")
+
+print("/nPress Enter to exit...")
